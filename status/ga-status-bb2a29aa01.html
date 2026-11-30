@@ -483,7 +483,7 @@ dash.draw('addinBoard', (el) => {
     const bar = g.append('div').attr('class', 'sd-bar');
     bar.append('i').attr('class', 'green').style('width', `${r.complete_pct}%`);
   }
-  h.append('p').attr('class', 'sd-note').text(`Add-in batches: ${b.green} done, ${b.red} waiting on a build, a licence or Steven, ${b.blue} not started (${b.total} in the add-in's GA schedule).`);
+  h.append('p').attr('class', 'sd-note').text(`Add-in batches: ${b.green} done, ${b.red} waiting on a build, a licence or a decision, ${b.blue} not started (${b.total} in the add-in's GA schedule).`);
 });
 
 // Industry heat table

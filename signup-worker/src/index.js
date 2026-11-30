@@ -78,7 +78,7 @@ export default {
       consent: b.consent === true || b.consent === "yes",
     };
     if (!s.name || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(s.email) || !s.organisation || !s.consent)
-      return json({ ok: false, error: "Please give your name, a work email, your organisation, and tick the consent box." }, 422, origin);
+      return json({ ok: false, error: "Please give your name, a work email, your organization, and tick the consent box." }, 422, origin);
 
     const ip = req.headers.get("CF-Connecting-IP") || "0";
     const ipHash = await sha256(`${env.IP_SALT || "biruniq"}:${ip}`);
@@ -93,7 +93,7 @@ export default {
       clean(b.consent_text, 600), clean(b.page, 300), ipHash, clean(req.headers.get("User-Agent"), 300)).run();
 
     const link = `https://youtu.be/${env.VIDEO_ID}`;
-    const rows = [["Name", s.name], ["Email", s.email], ["Organisation", s.organisation], ["Role", s.role], ["Country", s.country],
+    const rows = [["Name", s.name], ["Email", s.email], ["Organization", s.organisation], ["Role", s.role], ["Country", s.country],
       ["Interests", s.interests.join(", ")], ["Message", s.message], ["Page", clean(b.page, 300)], ["When", now]]
       .map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;color:#666">${k}</td><td>${esc(v || "—")}</td></tr>`).join("");
     // Mail failures never fail the sign-up: the row is already stored.

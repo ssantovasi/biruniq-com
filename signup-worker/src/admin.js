@@ -138,8 +138,8 @@ tr.new td:first-child{box-shadow:inset 3px 0 0 var(--brass)}.tag{color:var(--bra
 .mut{color:var(--mut);font-size:.82rem}.msg{max-width:36ch;white-space:pre-wrap}a{color:#8DB8EC}
 </style></head><body><div class="wrap">
 <h1>Birun<b>IQ</b> sign-ups</h1><p class="sub" id="sub">Loading…</p>
-<div class="bar"><span class="pill" id="total"></span><span class="pill new" id="fresh"></span><input id="q" type="search" placeholder="Search name, email, organisation" aria-label="Search"><button id="seen" type="button">Mark all as seen</button></div>
-<div class="tbl"><table><thead><tr><th>When (UTC)</th><th>Name</th><th>Organisation · role</th><th>Email</th><th>Country</th><th>Interests</th><th>Message</th><th>Page</th></tr></thead><tbody id="rows"></tbody></table></div>
+<div class="bar"><span class="pill" id="total"></span><span class="pill new" id="fresh"></span><input id="q" type="search" placeholder="Search name, email, organization" aria-label="Search"><button id="seen" type="button">Mark all as seen</button></div>
+<div class="tbl"><table><thead><tr><th>When (UTC)</th><th>Name</th><th>Organization · role</th><th>Email</th><th>Country</th><th>Interests</th><th>Message</th><th>Page</th></tr></thead><tbody id="rows"></tbody></table></div>
 </div><script>
 const e=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 let data=[],q="";

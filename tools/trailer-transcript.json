@@ -20,12 +20,12 @@
   {
    "id": "b2-build",
    "start": 34.2,
-   "text": "It's built in Rust, on Postgres and PostGIS, with a React web client, a Flutter field app, and model inference in a containerised sidecar. It deploys three ways: as SaaS, as a sovereign hybrid, or as an air-gap capable build for customers who need a lockout."
+   "text": "It's built in Rust, on Postgres and PostGIS, with a React web client, a Flutter field app, and model inference in a containerized sidecar. It deploys three ways: as SaaS, as a sovereign hybrid, or as an air-gap capable build for customers who need a lockout."
   },
   {
    "id": "b3-industries",
    "start": 53.6,
-   "text": "Seventeen industries, live today. From defence and critical infrastructure, to environment, agriculture, and land."
+   "text": "Seventeen industries, live today. From defense and critical infrastructure, to environment, agriculture, and land."
   },
   {
    "id": "b4-counts",
@@ -40,7 +40,7 @@
   {
    "id": "c1-defence",
    "start": 91.9,
-   "text": "Start with defence and security. WatchFloor is the command picture. Protected assets on one map, each with its own record."
+   "text": "Start with defense and security. WatchFloor is the command picture. Protected assets on one map, each with its own record."
   },
   {
    "id": "c2-lens",
@@ -105,7 +105,7 @@
   {
    "id": "e2-flood",
    "start": 204.2,
-   "text": "FloodSurge sets critical facilities against FEMA flood zones. Then modelled streamflow, and river gauges."
+   "text": "FloodSurge sets critical facilities against FEMA flood zones. Then modeled streamflow, and river gauges."
   },
   {
    "id": "e3a-green",
@@ -175,7 +175,7 @@
   {
    "id": "h1-close",
    "start": 344.5,
-   "text": "Defence. Energy. Environment. Land. One system."
+   "text": "Defense. Energy. Environment. Land. One system."
   },
   {
    "id": "z1",

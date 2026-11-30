@@ -22,12 +22,12 @@
    ],
    [
     "Maritime Domain Awareness",
-    "Vessel traffic, anchorage behaviour and approach monitoring across the territorial sea."
+    "Vessel traffic, anchorage behavior and approach monitoring across the territorial sea."
    ]
   ],
   "practice": "95 hospitals · 201 schools · 94 maritime features · 56 emergency assets",
   "asks": "“Which schools and hospitals fall inside tonight’s flood extent, and who is nearest?”",
-  "resolves": "Joins the live layer catalogue to the modelled extent, ranks facilities by exposure, and resolves the nearest response asset that can reach each one.",
+  "resolves": "Joins the live layer catalog to the modeled extent, ranks facilities by exposure, and resolves the nearest response asset that can reach each one.",
   "guardrail": "The agent answers only inside the asking user’s licensed layers and grants — it inherits the interface’s checks, so there is no back door through the assistant."
  },
  "africa": {
@@ -80,7 +80,7 @@
  "terra": {
   "served": "LAND ADMINISTRATION",
   "pain": "Ministries of lands, national registries and cadastral agencies — most occupied land has no registered title, and a national survey is neither affordable nor fast enough to change that.",
-  "summary": "2 department modules. Parcel candidates are machine-delineated from imagery and promoted only by a human; BacksightIQ replays a recorded run — not yet a live tenure database.",
+  "summary": "2 department modules. Parcel candidates are machine-delineated from imagery and promoted only by a human; every parcel change is written to an append-only, hash-chained record. Signing is not built yet, and BacksightIQ still replays a recorded run for its proofs.",
   "modules": [
    [
     "BacksightIQ",
@@ -91,7 +91,7 @@
     "LADM-aligned cadastral ingest from Esri Parcel Fabric or any ArcGIS FeatureServer — the same live pipeline deployed in One Africa, with candidate review."
    ]
   ],
-  "practice": "Candidate land units, each awaiting a reviewer · BacksightIQ as a recorded run",
+  "practice": "Candidate land units, each awaiting a reviewer · every parcel change on an append-only record · signing not built",
   "asks": "“Can this parcel’s history be proved to somebody who does not trust the registry?”",
   "resolves": "Replays the parcel’s events against a published root, so a bank, a court or a citizen can verify the record independently — without the registry’s cooperation and without BirunIQ running.",
   "guardrail": "An AI-segmented boundary is evidence, not title. The lowest rung of the tenure ladder carries no legal effect at all."
@@ -116,7 +116,7 @@
   ],
   "practice": "Optical · SAR · thermal — confidence earned, not asserted",
   "asks": "“Did anything change at our highest-priority assets overnight?”",
-  "resolves": "A background daemon searches the catalogues on a priority-driven interval and runs real optical, SAR and thermal detectors, opening a scored incident when it finds change.",
+  "resolves": "A background daemon searches the catalogs on a priority-driven interval and runs real optical, SAR and thermal detectors, opening a scored incident when it finds change.",
   "guardrail": "Confidence is a band, never a fabricated percentage — and it is only raised where independent modalities agree. A degraded model cannot invent an incident."
  },
  "guardian": {
@@ -142,7 +142,7 @@
    ],
    [
     "Defense & Military",
-    "Military and defence-adjacent sites held inside the same protective picture."
+    "Military and defense-adjacent sites held inside the same protective picture."
    ]
   ],
   "practice": "50 scored sites, every score decomposed · demonstration weights, awaiting an assessing body",
@@ -161,15 +161,15 @@
    ],
    [
     "River Watch",
-    "Observed and forecast stage at every gauge, coloured by that gauge’s own NWS flood categories, with a hydrograph for each."
+    "Observed and forecast stage at every gauge, colored by that gauge’s own NWS flood categories, with a hydrograph for each."
    ],
    [
     "Rain & Streamflow Outlook",
-    "MRMS observed rain and WPC forecast precipitation, each with its issue time read from the file, and National Water Model short-range streamflow on river reaches, marked as modelled."
+    "MRMS observed rain and WPC forecast precipitation, each with its issue time read from the file, and National Water Model short-range streamflow on river reaches, marked as modeled."
    ],
    [
     "Observed Extent",
-    "Where the water is now, from imagery. No code yet — blocked on two open data-licence items."
+    "Where the water is now, from imagery. No code yet — blocked on two open data-license items."
    ],
    [
     "Forecast Inundation",
@@ -196,7 +196,7 @@
  "spilltrace": {
   "served": "OIL SPILL RESPONSE",
   "pain": "Coastguards, environment ministries and port authorities — the party carrying the coastal duty, which is rarely the party carrying the operating duty.",
-  "summary": "9 department modules, all nine with a working console. Detection returns candidates, not confirmed slicks, and every live forecast is labelled simulated until an ocean-forcing feed is connected.",
+  "summary": "9 department modules, all nine with a working console. Detection returns candidates, not confirmed slicks, and every live forecast is labeled simulated until an ocean-forcing feed is connected.",
   "modules": [
    [
     "SpillTrace Command",
@@ -228,21 +228,21 @@
    ],
    [
     "Response Assets & Tasking",
-    "Booms, skimmers, vessels and crews against the protection gap. The ensemble optimiser is designed, not built."
+    "Booms, skimmers, vessels and crews against the protection gap. The ensemble optimizer is designed, not built."
    ],
    [
     "Remediation & Waste",
     "Cleanup as a capacity problem: a waste-movement ledger, recorded and corrected on screen, with its correction chain. The rest of the remediation design is not built yet."
    ]
   ],
-  "practice": "Nine consoles live · detection in phase A · forecasts labelled simulated",
+  "practice": "Nine consoles live · detection in phase A · forecasts labeled simulated",
   "asks": "“Which receptors does this spill reach first, and which of them can nobody act for?”",
   "resolves": "Runs the drift ensemble against the receptor registry and reports arrival by lead time — leading with the receptors that have no response arrangement behind them.",
   "guardrail": "A receptor with no data is not a receptor that is safe, and an unwatched sea is not a clean sea. Readiness leads with what is missing."
  },
  "watchfloor": {
   "served": "MILITARY INTELLIGENCE · GEOINT",
-  "pain": "Defence intelligence and national GEOINT agencies — An all-source watch runs on five consoles and one whiteboard.",
+  "pain": "Defense intelligence and national GEOINT agencies — An all-source watch runs on five consoles and one whiteboard.",
   "summary": "One watch floor instead of five consoles. 10 department modules, each owned and accountable on its own.",
   "modules": [
    [
@@ -251,7 +251,7 @@
    ],
    [
     "Requirements & RFI",
-    "Requests for information triaged against what the organisation already holds, before anything is tasked."
+    "Requests for information triaged against what the organization already holds, before anything is tasked."
    ],
    [
     "Collection Management",
@@ -259,7 +259,7 @@
    ],
    [
     "Exploitation Workspace",
-    "Where an image becomes a judgement — at the claim level the imagery is entitled to support."
+    "Where an image becomes a judgment — at the claim level the imagery is entitled to support."
    ],
    [
     "Order of Battle",
@@ -310,7 +310,7 @@
    ],
    [
     "Trafficking",
-    "Narcotics, arms and human-trafficking indicators built from behaviour, not self-report."
+    "Narcotics, arms and human-trafficking indicators built from behavior, not self-report."
    ],
    [
     "IUU Fishing",
@@ -335,7 +335,7 @@
   ],
   "practice": "Dark, correlated and un-adjudicated contacts counted apart — and an empty window says it is empty",
   "asks": "“Which contacts in the zone are not who they claim to be?”",
-  "resolves": "Correlates radar and optical returns against AIS, then scores voyage behaviour, flag history and identity against the pattern each vessel departs from.",
+  "resolves": "Correlates radar and optical returns against AIS, then scores voyage behavior, flag history and identity against the pattern each vessel departs from.",
   "guardrail": "Contacts that could not be adjudicated are kept rigorously apart from dark ones — a sensor gap is not evidence of concealment."
  },
  "grid": {
@@ -353,7 +353,7 @@
    ],
    [
     "CIP & Major Projects",
-    "The capital programme tracked spatially, with schedule from the scheduling system on the same map."
+    "The capital program tracked spatially, with schedule from the scheduling system on the same map."
    ],
    [
     "Storm Response",
@@ -407,7 +407,7 @@
     "Corridor loading against firm capacity, busiest first, with anything above limit flagged."
    ],
    [
-    "Demand Centres",
+    "Demand Centers",
     "Where the draw is, how firm it is, and which contracted peaks are about to be exceeded."
    ],
    [
@@ -525,19 +525,19 @@
     "Live conditions over the airfield, joined to surface condition and operational restriction."
    ]
   ],
-  "practice": "265 airfield features (reference build)",
+  "practice": "265 airfield features (reference build) · records, KPIs and ARFF incidents",
   "asks": "“Which movement areas are due for inspection before the next peak?”",
   "resolves": "Scores airfield features by condition history, traffic loading and time since last inspection, and sequences the work into the available windows.",
-  "guardrail": "Airside safety decisions stay with the authority. The output is a prioritised list, never a clearance."
+  "guardrail": "Airside safety decisions stay with the authority. The output is a prioritized list, never a clearance."
  },
  "milepost": {
   "served": "TRANSPORTATION · DOT",
-  "pain": "State and national transport departments — A DOT is accountable at two altitudes at once: a commissioner answering for a multi-year capital programme, and a crew answering for today’s lane closure.",
+  "pain": "State and national transport departments — A DOT is accountable at two altitudes at once: a commissioner answering for a multi-year capital program, and a crew answering for today’s lane closure.",
   "summary": "Executive overview first, then drill to the crew. 10 department modules, each owned and accountable on its own.",
   "modules": [
    [
     "Executive Overview",
-    "The whole programme at commissioner altitude — spend, schedule and condition by district."
+    "The whole program at commissioner altitude — spend, schedule and condition by district."
    ],
    [
     "Pavement Management",
@@ -549,7 +549,7 @@
    ],
    [
     "Lane Striping",
-    "Marking retroreflectivity, wear and the repaint programme by route."
+    "Marking retroreflectivity, wear and the repaint program by route."
    ],
    [
     "Live Traffic",
@@ -576,14 +576,14 @@
     "Incident command over the roadway, with detour and closure control."
    ]
   ],
-  "practice": "1,537 transportation features (reference build)",
+  "practice": "1,537 transportation features (reference build) · records, KPIs and incidents",
   "asks": "“Which projects are slipping, and is it cost, schedule or scope?”",
   "resolves": "Rolls project health up to portfolio level and decomposes every red flag into the specific metric that caused it.",
   "guardrail": "No aggregate without its parts — each roll-up drills straight to the project record it was computed from."
  },
  "blueprint": {
   "served": "INFRASTRUCTURE DELIVERY · AEC",
-  "pain": "Owners, programme managers and contractors — Capital delivery fails in the gap between design and ground.",
+  "pain": "Owners, program managers and contractors — Capital delivery fails in the gap between design and ground.",
   "summary": "Constructability before the ground is broken. 9 department modules, each owned and accountable on its own.",
   "modules": [
    [
@@ -616,17 +616,17 @@
    ],
    [
     "Stakeholder Mgmt & Access",
-    "Landowner, neighbour and authority engagement against the parcel and the programme."
+    "Landowner, neighbor and authority engagement against the parcel and the program."
    ],
    [
     "Live Traffic",
-    "Haul routes and public impact modelled against the active work zone."
+    "Haul routes and public impact modeled against the active work zone."
    ]
   ],
-  "practice": "363 site features with 3D construction (reference build)",
+  "practice": "363 site features with 3D construction (reference build) · records, KPIs and cut/fill",
   "asks": "“Which sites changed since the last inspection, and does that match reported progress?”",
   "resolves": "Compares imagery epochs against the reported construction schedule and surfaces the divergence, site by site.",
-  "guardrail": "Progress remains the inspector’s judgement. The AI supplies the discrepancy, not the verdict."
+  "guardrail": "Progress remains the inspector’s judgment. The AI supplies the discrepancy, not the verdict."
  },
  "harvest": {
   "served": "AGRICULTURE INTELLIGENCE",
@@ -643,7 +643,7 @@
    ],
    [
     "Crop Health",
-    "Vigour and stress by field, through the season rather than at the end of it."
+    "Vigor and stress by field, through the season rather than at the end of it."
    ],
    [
     "Yield Forecast",

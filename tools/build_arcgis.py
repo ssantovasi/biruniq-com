@@ -54,7 +54,7 @@ def main(src: Path) -> None:
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>{title} · BirunIQ</title>
-<meta name="description" content="An interactive mock-up of BirunIQ for ArcGIS users: an example organisation, demo utility data on real public map data." />
+<meta name="description" content="An interactive mock-up of BirunIQ for ArcGIS users: an example organization, demo utility data on real public map data." />
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml" />
 <style>html,body{{margin:0}}body{{font:14px system-ui,-apple-system,"Segoe UI",sans-serif}}[hidden]{{display:none!important}}</style>
 </head>

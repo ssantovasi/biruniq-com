@@ -14,7 +14,7 @@ The public BirunIQ site, published on GitHub Pages from `main` (custom domain in
 |---|---|
 | `index.html` | Home: hero over the Earth with al-Biruni's construction drawn live, the thesis, counts, the gated trailer and sign-up, the whole-system sunburst, the six buyer groups, the grand vision, the AI analyst, "it says so", sovereignty, why one engine, the name, what's not built, the finale |
 | `editions.html`, `editions/<slug>.html` | All 17 editions. Each page has the industry served, its department modules with descriptions, one analyst question with its guardrail, a film loop, the trailer narration and a sign-up |
-| `platform.html` | The engine: enterprise system and five gates, identity-first agent, shared capabilities, the 98-source registry, BirunIQ Field, export, 3D, two clocks, provenance, stack |
+| `platform.html` | The engine: enterprise system and five gates, identity-first agent, shared capabilities, the 99-source registry, BirunIQ Field, export, 3D, two clocks, provenance, stack |
 | `sovereignty.html` | SaaS, sovereign hybrid, air-gap capable; nothing phones home; the egress gate; separation |
 | `trailer.html` | The trailer, behind the sign-up, with chapters and the full transcript |
 | `story.html` | The name: al-Biruni's dip-angle construction and the mark |

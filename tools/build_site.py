@@ -33,7 +33,7 @@ TM = '<span class="tm">™</span>'
 GROUPS = [
     ("gov", "Government & cities", "The agency's whole picture: city, continent, land."),
     ("safety", "Public safety & crisis", "Watch named places, score the infrastructure, run the incident."),
-    ("defence", "Defence & maritime", "The command picture, and what moves at sea without a signal."),
+    ("defence", "Defense & maritime", "The command picture, and what moves at sea without a signal."),
     ("energy", "Utilities & energy", "Networks, storage, generation and the plant itself."),
     ("transport", "Transport & infrastructure", "Airports, roads and bridges, and the projects that build them."),
     ("land", "Land & environment", "Fields, habitat, groundwater and the evidence on the ground."),
@@ -48,8 +48,8 @@ ED = [
          film=[(256.3, "Atlas is the smart-city view. Sensors with a 24 hour trend, assets, incidents, emergency units."),
                (266.6, "Maritime shows vessels with their stored tracks. And a mapbook can be generated straight from the current view.")]),
     dict(slug="africa", cat="africa", name="One Africa", group="gov", sector="Continental government",
-         line="Continental programmes on one map.",
-         body=["One Africa carries continental programmes in one place: command, food and agriculture, health and immunisation, borders, ports, land use and land cover, flood and climate risk, and settlements.",
+         line="Continental programs on one map.",
+         body=["One Africa carries continental programs in one place: command, food and agriculture, health and immunisation, borders, ports, land use and land cover, flood and climate risk, and settlements.",
                "In the trailer it runs a port: vessels, terminals and berth occupancy."],
          film=[(281.7, "One Africa runs a port. Vessels, terminals, berth occupancy.")]),
     dict(slug="terra", cat="terra", name="Terra", group="gov", sector="Land administration",
@@ -64,26 +64,26 @@ ED = [
          film=[(108.4, "Sentry watches named sites. Each gets a risk score, and the drivers behind it, and incidents land in a console.")]),
     dict(slug="guardian", cat="guardian", name="Guardian", group="safety", sector="Critical-infrastructure protection",
          line="Score the infrastructure itself. Then stand it up in 3D.",
-         body=["Guardian scores critical infrastructure directly: energy, utilities and transport, emergency services, defence. Each asset carries its own record and its stored risk score.",
+         body=["Guardian scores critical infrastructure directly: energy, utilities and transport, emergency services, defense. Each asset carries its own record and its stored risk score.",
                "In the 3D severity view every asset stands at its stored score. Taller means more severe, so the worst exposure reads from across the room."],
          film=[(115.9, "Guardian scores the infrastructure itself. Starting with energy."),
                (123.6, "Then bridges and tunnels. Four products, one system underneath."),
                (131.4, "Now critical infrastructure. In this view, every asset stands at its stored risk score. Taller means more severe.")]),
     dict(slug="floodsurge", cat="floodsurge", name="FloodSurge", group="safety", sector="Riverine flood",
          line="Critical facilities against the flood zones, the rivers and the forecast.",
-         body=["FloodSurge sets critical facilities against FEMA flood zones, then adds modelled streamflow and river gauges with their stage.",
+         body=["FloodSurge sets critical facilities against FEMA flood zones, then adds modeled streamflow and river gauges with their stage.",
                "The sources are public and named on screen: the FEMA National Flood Hazard Layer, the NOAA National Water Model, the National Water Prediction Service and USGS gauges."],
-         film=[(201.2, "FloodSurge sets critical facilities against FEMA flood zones. Then modelled streamflow, and river gauges.")]),
+         film=[(201.2, "FloodSurge sets critical facilities against FEMA flood zones. Then modeled streamflow, and river gauges.")]),
     dict(slug="spilltrace", cat="spilltrace", name="SpillTrace", group="safety", sector="Oil-spill response",
          line="The incident, the slick on every pass, and what lies in its path.",
          body=["SpillTrace records an incident, the slick area seen on each pass, and the receptors in its path. Drift and trajectory, escalation, shoreline survey, response assets and remediation follow from the same record.",
                "Records in the demonstration are synthetic, and each one says so."],
          film=[(193.3, "Environmental. SpillTrace records an incident, the slick area seen on each pass, and the receptors in its path.")]),
-    dict(slug="watchfloor", cat="watchfloor", name="WatchFloor", group="defence", sector="Defence decision intelligence",
+    dict(slug="watchfloor", cat="watchfloor", name="WatchFloor", group="defence", sector="Defense decision intelligence",
          line="The command picture. Every protected asset, with its own record.",
          body=["WatchFloor is the command picture: protected assets on one map, each with its own record.",
                "Around it sit the rest of the intelligence cycle: requirements and requests for information, collection management, exploitation, order of battle, the maritime, air and ground pictures, all-source fusion, and production."],
-         film=[(91.9, "Start with defence and security. WatchFloor is the command picture. Protected assets on one map, each with its own record.")]),
+         film=[(91.9, "Start with defense and security. WatchFloor is the command picture. Protected assets on one map, each with its own record.")]),
     dict(slug="maritimelens", cat="maritimelens", name="MaritimeLens", group="defence", sector="Naval patrol",
          line="Dark vessels. And it says so when it can't tell.",
          body=["MaritimeLens flags radar detections that have no matching ship signal. Those are dark vessels. When the evidence can't settle it, the verdict says indeterminate rather than guessing.",
@@ -258,7 +258,7 @@ def signup_section(depth=0, title="Sign up to watch the trailer.", lede=None, pe
       <label>Work email<input type="email" name="email" required maxlength="200" autocomplete="email" /></label>
     </div>
     <div class="row">
-      <label>Organisation<input type="text" name="organisation" required maxlength="160" autocomplete="organization" /></label>
+      <label>Organization<input type="text" name="organisation" required maxlength="160" autocomplete="organization" /></label>
       <label>Role<input type="text" name="role" maxlength="120" autocomplete="organization-title" /></label>
     </div>
     <label>Country<input type="text" name="country" maxlength="80" autocomplete="country-name" /></label>
@@ -275,7 +275,7 @@ def signup_section(depth=0, title="Sign up to watch the trailer.", lede=None, pe
 # ── hero construction (al-Biruni's dip-angle diagram over the Earth) ──────
 def construction():
     """al-Biruni's construction drawn on the hero Earth, in the Earth image's own
-    coordinates (viewBox 0..100, centre 50,50, radius 50/1.12 = 44.64: the render's
+    coordinates (viewBox 0..100, center 50,50, radius 50/1.12 = 44.64: the render's
     extent). A is the star, T the tangency (computed: A->T is tangent to the
     circle), P the foot of h on the surface along A->C."""
     return """<svg class="construct" viewBox="0 0 100 100" aria-hidden="true">
@@ -310,12 +310,12 @@ def whole_system(depth=0):
     <h2 class="h2 split">Platform, sector, module, task, feature.</h2>
     <div class="tiers">
       <div class="rv"><b>1</b><p><span>Platform</span>One sovereign engine: {N_CAPS} shared capabilities, one data fabric, one identity, one agent.</p></div>
-      <div class="rv d1"><b data-count="17">17</b><p><span>Industry editions</span>A curated catalogue with its own theme, geography and data. All seventeen are live.</p></div>
+      <div class="rv d1"><b data-count="17">17</b><p><span>Industry editions</span>A curated catalog with its own theme, geography and data. All seventeen are live.</p></div>
       <div class="rv d2"><b data-count="130">130</b><p><span>Department modules</span>The unit a department buys and is held accountable for.</p></div>
       <div class="rv d3"><b data-count="346">346</b><p><span>Declared tasks</span>The use-cases a surface is built to answer. Where a module declares none, the ring shows the gap rather than filling it.</p></div>
       <div class="rv d4"><b data-count="1539">1539</b><p><span>Feature attachments</span>Any of the {N_CAPS} shared capabilities can be cross-added to any module.</p></div>
     </div>
-    <p class="footnote rv">Every arc is generated from the engine's own catalogue. Nothing in this diagram is drawn by hand.</p>
+    <p class="footnote rv">Every arc is generated from the engine's own catalog. Nothing in this diagram is drawn by hand.</p>
   </div>
 </div></section>"""
 
@@ -370,7 +370,7 @@ def page_home():
   <div class="sec-head"><span class="eyebrow rv">The thesis</span><h2 class="display split" style="font-size:clamp(2.4rem,6vw,5.4rem)">From observation to insight, and from insight to <span class="iq">action.</span></h2>
   <p class="lede rv d2">Satellites, sensors, registries and crews in the field already produce more observation than any agency can read. BirunIQ is the layer that turns all of it into decisions an agency can defend, in seventeen industries at once, on one sovereign engine.</p></div>
   <div class="grid g3">
-    <div class="card rv"><span class="k">01 · Observe</span><h3 class="h3">Every source, one fabric</h3><p>SAR, optical, thermal and 98 registered external sources, arriving continuously, plus what crews capture in the field.</p></div>
+    <div class="card rv"><span class="k">01 · Observe</span><h3 class="h3">Every source, one fabric</h3><p>SAR, optical, thermal and 99 registered external sources, arriving continuously, plus what crews capture in the field.</p></div>
     <div class="card rv d1"><span class="k">02 · Reason</span><h3 class="h3">One analyst</h3><p>An agent that reasons across every source the asking user is entitled to see, and nothing more.</p></div>
     <div class="card rv d2"><span class="k" style="color:var(--brass)">03 · Act</span><h3 class="h3">The deliverable you're held to</h3><p>Department modules that produce the record, the report and the decision the agency is actually accountable for.</p></div>
   </div>
@@ -380,7 +380,7 @@ def page_home():
   <div class="stats">
     <div class="stat rv"><b data-count="{N_INDUSTRIES}">{N_INDUSTRIES}</b><span>Industries</span><small>Each a licensed edition, on the same engine.</small></div>
     <div class="stat rv d1"><b data-count="{N_MODULES}">{N_MODULES}</b><span>Modules</span><small>{N_DEPT} department modules and 3 platform modules.</small></div>
-    <div class="stat rv d2"><b data-count="98">98</b><span>Registered sources</span><small>In seventeen categories, each connection-tested.</small></div>
+    <div class="stat rv d2"><b data-count="99">99</b><span>Registered sources</span><small>In seventeen categories, each connection-tested.</small></div>
     <div class="stat rv d3"><b data-count="{N_CAPS}">{N_CAPS}</b><span>Shared capabilities</span><small>Built once, inherited by every edition in the same release.</small></div>
   </div>
   <p class="footnote">Counts from the module registry and the source registry, November 2026.</p>
@@ -437,7 +437,7 @@ def page_home():
   <div class="grid g4">
     <div class="card rv"><span class="k">In-territory</span><h3 class="h3">Runs where you need it</h3><p>Container-packaged, with its own tenant, its own data and its own identity.</p></div>
     <div class="card rv d1"><span class="k">In the database</span><h3 class="h3">Isolation by row-level security</h3><p>Tenant and team isolation enforced by Postgres across every tenant table, not a filter in the application.</p></div>
-    <div class="card rv d2"><span class="k">Licence as a gate</span><h3 class="h3">Resolved in code</h3><p>Every source carries a licence verdict. Avoid-sources are never offered; view-only sources are server-proxied.</p></div>
+    <div class="card rv d2"><span class="k">License as a gate</span><h3 class="h3">Resolved in code</h3><p>Every source carries a license verdict. Avoid-sources are never offered; view-only sources are server-proxied.</p></div>
     <div class="card rv d3"><span class="k">Nothing spends itself</span><h3 class="h3">A human accepts the cost</h3><p>Commercial imagery tasking shows an indicative price before anyone commits.</p></div>
   </div>
   <div class="modes" style="margin-top:18px">
@@ -445,13 +445,13 @@ def page_home():
     <div class="mode rv d1"><span class="tagx">Connected</span><h3>Sovereign hybrid</h3><p>For data that must stay under the customer's own control, with external data still behind the gate.</p></div>
     <div class="mode rv d2"><span class="tagx" style="color:var(--brass)">Lockout</span><h3>Air-gap capable</h3><p>A per-customer build in which no runtime call leaves the boundary, verified on the build before it ships.</p></div>
   </div>
-  <p class="footnote" style="margin-top:26px">In every profile: no telemetry, no licence check, no crash reporter, no font from a CDN. <a href="sovereignty.html" style="color:var(--ivory)">Sovereignty in depth →</a></p>
+  <p class="footnote" style="margin-top:26px">In every profile: no telemetry, no license check, no crash reporter, no font from a CDN. <a href="sovereignty.html" style="color:var(--ivory)">Sovereignty in depth →</a></p>
 </div></section>
 
 <section class="sec band"><div class="wrap">
   <div class="sec-head"><span class="eyebrow rv">Why one engine</span><h2 class="h2 split">The market makes you pick one. We refuse the trade.</h2></div>
   <div class="vs rv">
-    <div><b>General-purpose GIS</b><p>Powerful and generic. Becomes a solution only after a long integration programme.</p></div>
+    <div><b>General-purpose GIS</b><p>Powerful and generic. Becomes a solution only after a long integration program.</p></div>
     <div><b>Point solutions</b><p>Excellent at one job. The second question needs a second vendor and a second contract.</p></div>
     <div><b>Consultancy builds</b><p>Fits on delivery day. Improves only when funded again, and never benefits from anything built for anyone else.</p></div>
     <div><b>Imagery and analytics APIs</b><p>Sell inputs, not decisions. Someone still has to build the operating picture.</p></div>
@@ -477,7 +477,7 @@ def page_home():
   <div class="grid g3">
     <div class="card rv"><span class="k">Not built</span><h3 class="h3">FireLens</h3><p>Wildfire, the eighteenth edition: named and scoped, with no code behind it yet.</p></div>
     <div class="card rv d1"><span class="k">Not built</span><h3 class="h3">Calibrated confidence</h3><p>Confidence bands today are fused from independent detectors. Calibration against held-out data is the next step.</p></div>
-    <div class="card rv d2"><span class="k">Not built</span><h3 class="h3">Live ocean forcing</h3><p>Spill drift forecasts stay labelled simulated until an ocean-forcing feed is connected.</p></div>
+    <div class="card rv d2"><span class="k">Not built</span><h3 class="h3">Signed land records</h3><p>Every parcel change is already written to an append-only record. Signing it, and the evidence bundle a bank or a court can check on its own, come next.</p></div>
   </div>
 </div></section>
 
@@ -487,7 +487,7 @@ def page_home():
   <p class="lede rv d2" style="text-align:center">It is one sovereign engine that gets better every time anyone asks it a new question.</p>
   <div class="grid g3" style="text-align:left;width:100%;margin-top:10px">
     <div class="card rv"><span class="k">The engine</span><p>{N_CAPS} shared capabilities, one data fabric, one identity, one agent, built once and inherited by every edition in the same release.</p></div>
-    <div class="card rv d1"><span class="k">The editions</span><p>Seventeen accountable industries and {N_DEPT} department modules, each a catalogue and a theme on the same engine, none of them a fork.</p></div>
+    <div class="card rv d1"><span class="k">The editions</span><p>Seventeen accountable industries and {N_DEPT} department modules, each a catalog and a theme on the same engine, none of them a fork.</p></div>
     <div class="card rv d2"><span class="k">The standard</span><p>Provenance that holds, lineage that is recorded, and every gap stated on the face of the product.</p></div>
   </div>
   <p class="h3 rv" style="margin-top:20px">The platform that measures the Earth.</p>
@@ -509,7 +509,7 @@ def page_editions():
   <div class="media"><img src="assets/media/loops/{e['slug']}.webp" alt="" loading="lazy" width="1280" height="720" /><video muted loop playsinline preload="none" data-src="assets/media/loops/{e['slug']}.mp4" data-auto="hover" aria-hidden="true"></video></div>
   <div class="body"><span class="k">{E(e['sector'])} · {len(DECK[e['slug']]['modules'])} modules</span><b>BirunIQ {E(e['name'])}</b><p>{E(e['line'])}</p><span class="more">Explore {E(e['name'])} →</span></div></a>""" for e in eds)
         body += f"""<div class="group-h rv"><h2 class="h3">{gname}</h2><span class="k">{len(eds)} editions</span></div><p class="rv" style="margin:-8px 0 22px">{gline}</p><div class="grid g3">{cards}</div>"""
-    return head("Editions · BirunIQ", "Seventeen BirunIQ editions in six buyer groups, from government and public safety to defence, energy, transport and environment, on one sovereign engine.") + header("editions.html") + f"""
+    return head("Editions · BirunIQ", "Seventeen BirunIQ editions in six buyer groups, from government and public safety to defense, energy, transport and environment, on one sovereign engine.") + header("editions.html") + f"""
 <section class="phero"><div class="wrap">
   <span class="eyebrow rv">Editions</span>
   <h1 class="display split">Seventeen industries.<br/>One engine.</h1>
@@ -590,10 +590,10 @@ def page_edition(e):
 
 CHAPTERS = [(0, "Open", "The Earth, the star and the sightline"), (20, "The premise", "One platform, one map, one catalog, one sign-in"),
             (34, "How it's built", "Rust, Postgres and PostGIS, React, Flutter; SaaS, sovereign hybrid, air-gap capable"),
-            (53, "Seventeen industries", "From defence and critical infrastructure to environment, agriculture and land"),
+            (53, "Seventeen industries", "From defense and critical infrastructure to environment, agriculture and land"),
             (62, "133 modules", "130 department modules, 3 platform modules, 30 shared capabilities"),
             (72, "One system", "Many tenants, licensed per edition, kept apart by row-level security"),
-            (90, "Defence & security", "WatchFloor, MaritimeLens, Sentry, Guardian"),
+            (90, "Defense & security", "WatchFloor, MaritimeLens, Sentry, Guardian"),
             (130, "Critical infrastructure", "3D severity, Grid, Flux, PetroCore, Milepost, Tower"),
             (195, "Environmental", "SpillTrace, FloodSurge, GreenScope, groundwater, Harvest"),
             (251, "Government & land", "Atlas, maritime, mapbook, Terra, One Africa, Blueprint"),
@@ -633,13 +633,13 @@ def page_platform():
             "Three-tier administration", "Floating, dockable panels", "Sun-position lighting and 3D measurement", "Drawing and annotation tools",
             "WGS84 · UTM · MGRS · State Plane", "UTM/MGRS grid overlay", "Street-level imagery", "Themeable interface",
             "Background monitoring daemon", "Multi-modal change detection", "LADM-aligned cadastral fabric", "Geography-aware data registry",
-            "External data-source integration (98)", "Commercial tasking with cost preview", "Point cloud and Gaussian splat rendering",
-            "Print-ready map export", "Mapbook generation", "Module catalogue system", "KPI dashboards", "Categorical and graduated symbology",
+            "External data-source integration (99)", "Commercial tasking with cost preview", "Point cloud and Gaussian splat rendering",
+            "Print-ready map export", "Mapbook generation", "Module catalog system", "KPI dashboards", "Categorical and graduated symbology",
             "Sketch and markup with GeoJSON export", "Live compass rail navigation", "Feature cross-pollination across modules",
             "Per-user data-source overrides", "Project-level access control", "Analyst-tunable thresholds", "Real-time feature synchronisation",
             "Sovereignty-enforced deployment"]
     caps_html = "".join(f"<li>{E(c)}</li>" for c in caps)
-    return head("Platform · BirunIQ", "Inside the BirunIQ engine: one agent inside the user's grants, one substrate for many owners, 98 registered sources, BirunIQ Field, what leaves the building, the city in 3D, and a record with two clocks.") + header("platform.html") + f"""
+    return head("Platform · BirunIQ", "Inside the BirunIQ engine: one agent inside the user's grants, one substrate for many owners, 99 registered sources, BirunIQ Field, what leaves the building, the city in 3D, and a record with two clocks.") + header("platform.html") + f"""
 <section class="phero"><div class="wrap">
   <span class="eyebrow rv">The platform</span>
   <h1 class="display split">Underneath all of it is one engine.</h1>
@@ -692,8 +692,8 @@ def page_platform():
 </div></section>
 
 <section class="sec"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow rv">Source data · the registry</span><h2 class="h2 split">98 registered sources. 17 categories. Each one connection-tested.</h2>
-  <p class="lede rv d2">The registry is not a list of links. It is the integration programme a customer never has to run, the licence review they never have to repeat, and the silent feed failure they never have to discover in front of a minister.</p></div>
+  <div class="sec-head"><span class="eyebrow rv">Source data · the registry</span><h2 class="h2 split">99 registered sources. 17 categories. Each one connection-tested.</h2>
+  <p class="lede rv d2">The registry is not a list of links. It is the integration program a customer never has to run, the license review they never have to repeat, and the silent feed failure they never have to discover in front of a minister.</p></div>
   <div class="grid g3">
     <div class="card rv"><span class="k">Boundaries & base</span><p>geoBoundaries · GADM · Overture · OpenStreetMap · OneGeology</p></div>
     <div class="card rv d1"><span class="k">Population & development</span><p>WorldPop · JRC GHSL · Kontur · HDX · World Bank · UN Data · Eurostat</p></div>
@@ -703,8 +703,8 @@ def page_platform():
     <div class="card rv d2"><span class="k">Tasking</span><p>Commercial SAR and optical tasking, costed before commitment. Nothing spends without a human.</p></div>
   </div>
   <div class="grid g4" style="margin-top:18px">
-    <div class="card rv"><div class="big">98</div><p>Sources registered, each an agreement, an endpoint, a schema and a refresh cadence.</p></div>
-    <div class="card rv d1"><div class="big">0</div><p>Licence breaches by accident: the verdict resolves in code, per module and per scope.</p></div>
+    <div class="card rv"><div class="big">99</div><p>Sources registered, each an agreement, an endpoint, a schema and a refresh cadence.</p></div>
+    <div class="card rv d1"><div class="big">0</div><p>License breaches by accident: the verdict resolves in code, per module and per scope.</p></div>
     <div class="card rv d2"><div class="big">Pass</div><p>A dead feed is visible: failures surface as a red result to an administrator, not an empty map.</p></div>
     <div class="card rv d3"><div class="big">Geo</div><p>Geography-aware: a national cadastre where one exists, the open continental fabric where it does not.</p></div>
   </div>
@@ -727,17 +727,17 @@ def page_platform():
 
 <section class="sec"><div class="wrap">
   <div class="sec-head"><span class="eyebrow rv">Export · layout · services</span><h2 class="h2 split">What leaves the building.</h2>
-  <p class="lede rv d2">An operating picture that cannot produce the artefact an agency files is a demonstration, not a system.</p></div>
+  <p class="lede rv d2">An operating picture that cannot produce the artifact an agency files is a demonstration, not a system.</p></div>
   <div class="grid g3">
     <div class="card rv"><span class="k">Export & layout</span><ul><li>Professional layout composer</li><li>Multi-page mapbook from the live scene</li><li>Print-ready map export</li><li>Incident and event reports in HTML and DOCX, from one report model on one stylesheet</li><li>GeoJSON export of sketches and markup</li></ul></div>
     <div class="card rv d1"><span class="k">Local data & GIS services</span><ul><li>ArcGIS Feature and Map Server, query and upsert</li><li>Your own ArcGIS Online or ArcGIS Enterprise account, each person signed in as themselves</li><li>ArcGIS layers linked into a module map, read with each viewer's own permissions</li><li>Attribute editing and publishing to ArcGIS (in controlled release)</li><li>COG · XYZ raster · GeoJSON URL · PostGIS</li><li>NASA GIBS and STAC as persistable overlays</li><li>Local GeoTIFF and CSV upload</li><li>LAS/LAZ point clouds committed as team-scoped layers, with lineage</li></ul></div>
-    <div class="card rv d2"><span class="k">The surfaces</span><ul><li>Floating, snapshot-able panels</li><li>KPI dashboards and the module catalogue</li><li>Point clouds and Gaussian splats</li><li>UTM/MGRS grid and coordinate readout</li></ul></div>
+    <div class="card rv d2"><span class="k">The surfaces</span><ul><li>Floating, snapshot-able panels</li><li>KPI dashboards and the module catalog</li><li>Point clouds and Gaussian splats</li><li>UTM/MGRS grid and coordinate readout</li></ul></div>
   </div>
 </div></section>
 
 <section class="sec band"><div class="wrap">
   <div class="feat" style="border-top:0">
-    <div class="rv"><span class="eyebrow">3D · the city as mesh</span><h2 class="h2" style="margin:16px 0">The city in three dimensions.</h2><p class="lede">Three independent mesh sources render in one scene, and features colour by attribute on both renderers. Coverage is stated: most buildings in the open sources carry no classification, and the legend says so rather than guessing.</p></div>
+    <div class="rv"><span class="eyebrow">3D · the city as mesh</span><h2 class="h2" style="margin:16px 0">The city in three dimensions.</h2><p class="lede">Three independent mesh sources render in one scene, and features color by attribute on both renderers. Coverage is stated: most buildings in the open sources carry no classification, and the legend says so rather than guessing.</p></div>
     <div class="fx"><div class="frame rv">{vid("guardian", label="3D severity")}</div></div>
   </div>
   <div class="feat rev">
@@ -745,7 +745,7 @@ def page_platform():
     <div class="rv"><span class="eyebrow">Record · two clocks</span><h2 class="h2" style="margin:16px 0">What we knew, and when we knew it.</h2><p class="lede">Every incident record carries two clocks: when something was true in the world, and when the system learned it. Corrections supersede; they never overwrite, and that is enforced at the database.</p></div>
   </div>
   <div class="feat">
-    <div class="rv"><span class="eyebrow">Provenance</span><h2 class="h2" style="margin:16px 0">Know where every answer came from.</h2><p class="lede">Every model the platform runs has a manifest entry: source, commit, weight hashes, licence text and fetch date. Anything a model synthesised rather than observed is marked, and the mark follows it to whatever is derived from it.</p></div>
+    <div class="rv"><span class="eyebrow">Provenance</span><h2 class="h2" style="margin:16px 0">Know where every answer came from.</h2><p class="lede">Every model the platform runs has a manifest entry: source, commit, weight hashes, license text and fetch date. Anything a model synthesized rather than observed is marked, and the mark follows it to whatever is derived from it.</p></div>
     <div class="fx"><div class="frame rv">{vid("harvest", label="Model output, reviewed")}</div></div>
   </div>
 </div></section>
@@ -757,7 +757,7 @@ def page_platform():
       <div class="card rv"><span class="k">Server</span><p>Rust, on Postgres and PostGIS.</p></div>
       <div class="card rv d1"><span class="k">Web</span><p>A React web client.</p></div>
       <div class="card rv d2"><span class="k">Mobile</span><p>A Flutter field app: BirunIQ Field.</p></div>
-      <div class="card rv d3"><span class="k">Models</span><p>Inference in a containerised sidecar, behind an interface, so the model is swappable.</p></div>
+      <div class="card rv d3"><span class="k">Models</span><p>Inference in a containerized sidecar, behind an interface, so the model is swappable.</p></div>
     </div>
   </div>
 </div></section>
@@ -766,7 +766,7 @@ def page_platform():
 
 
 def page_sovereignty():
-    return head("Sovereignty · BirunIQ", "Deploy BirunIQ as SaaS, as a sovereign hybrid, or as an air-gap capable build. No telemetry, no licence check, no crash reporter in any profile; external data only through a gate each tenant can switch off.") + header("sovereignty.html") + f"""
+    return head("Sovereignty · BirunIQ", "Deploy BirunIQ as SaaS, as a sovereign hybrid, or as an air-gap capable build. No telemetry, no license check, no crash reporter in any profile; external data only through a gate each tenant can switch off.") + header("sovereignty.html") + f"""
 <section class="phero"><div class="wrap">
   <img class="bg-earth" src="assets/media/earth-americas.webp" alt="" aria-hidden="true" />
   <span class="eyebrow rv">Sovereignty</span>
@@ -783,7 +783,7 @@ def page_sovereignty():
   <div class="feat" style="align-items:start">
     <div class="rv"><span class="eyebrow">In every profile</span><h2 class="h2" style="margin:16px 0">Nothing phones home.</h2><p class="lede">If a dependency phones home on its own, it does not go in.</p></div>
     <ul class="mods rv d1" style="grid-template-columns:1fr">
-      <li><span>01</span>No telemetry</li><li><span>02</span>No licence check</li><li><span>03</span>No crash reporter</li><li><span>04</span>No font from a CDN</li><li><span>05</span>A stored credential is sent only to the provider that issued it</li>
+      <li><span>01</span>No telemetry</li><li><span>02</span>No license check</li><li><span>03</span>No crash reporter</li><li><span>04</span>No font from a CDN</li><li><span>05</span>A stored credential is sent only to the provider that issued it</li>
     </ul>
   </div>
 
@@ -796,9 +796,9 @@ def page_sovereignty():
     <div class="rv"><span class="eyebrow">Separation</span><h2 class="h2" style="margin:16px 0">Kept apart where it counts.</h2></div>
     <div class="grid g2">
       <div class="card rv"><span class="k">Database</span><h3 class="h3">Row-level security</h3><p>Each tenant's data is separated in the database itself. The server refuses to start as a role that could bypass it.</p></div>
-      <div class="card rv d1"><span class="k">Access</span><h3 class="h3">Scoped by team</h3><p>Inside a tenant, access follows the team, not the whole organisation.</p></div>
+      <div class="card rv d1"><span class="k">Access</span><h3 class="h3">Scoped by team</h3><p>Inside a tenant, access follows the team, not the whole organization.</p></div>
       <div class="card rv d2"><span class="k">Identity</span><h3 class="h3">One sign-in, two factors</h3><p>One identity across every edition and the field app, with a second factor at sign-in.</p></div>
-      <div class="card rv d3"><span class="k">Licences</span><h3 class="h3">Clean supply chain</h3><p>Every model, dataset and dependency carries a licence class, and each model a provenance manifest.</p></div>
+      <div class="card rv d3"><span class="k">Licenses</span><h3 class="h3">Clean supply chain</h3><p>Every model, dataset and dependency carries a license class, and each model a provenance manifest.</p></div>
       <div class="card rv d3"><span class="k">Keys</span><h3 class="h3">Rotatable encryption</h3><p>Stored credentials and connector tokens are encrypted at rest, and the key can be rotated without losing them: the old key only decrypts while every row moves to the new one.</p></div>
       <div class="card rv"><span class="k">Personal data</span><h3 class="h3">Marked, and cleared on sign-out</h3><p>Every column that holds personal data carries a mark the database can be asked for. Signing out clears what the browser held of the person's name and work.</p></div>
     </div>
@@ -814,18 +814,18 @@ def page_sovereignty():
 
 ARCGIS_FILM = "VGVL_nK72ho"  # YouTube, unlisted; replace when a new cut is uploaded
 ARCGIS_STATUS = [
-    ("Read your content, your organisation's and ArcGIS Living Atlas, as yourself, through BirunIQ's proxy. Nothing is copied.", "ok", "Available today"),
+    ("Read your content, your organization's and ArcGIS Living Atlas, as yourself, through BirunIQ's proxy. Nothing is copied.", "ok", "Available today"),
     ("Edit attributes on hosted feature layers", "cr", "Controlled release"),
     ("Add features, delete features, change geometry", "soon", "Coming soon"),
-    ("Publish an uploaded BirunIQ dataset to your organisation as a new hosted feature layer, licence-checked, with its lineage", "cr", "Controlled release"),
+    ("Publish an uploaded BirunIQ dataset to your organization as a new hosted feature layer, license-checked, with its lineage", "cr", "Controlled release"),
     ("Publish analysis results as a new hosted service", "soon", "Coming soon"),
 ]
 ARCGIS_CARDS = [
     ("Available today", "Sign in as yourself", "Each person connects their own ArcGIS Online or ArcGIS Enterprise account as a Named User. Esri's permissions decide what they see, and no Esri token ever reaches the browser."),
     ("Available today", "Living Atlas, files and services", "Living Atlas layers through GeoWizard; file geodatabases, shapefiles, KML and KMZ; Esri REST feature, map and image services, WMS, WMTS and WFS. Credits are kept."),
-    ("Available today", "Style, filter and popups", "Icon markers, clustering, colour by attribute, line and polygon styles, attribute filters and full feature popups on ArcGIS layers. The ArcGIS layer itself is unchanged."),
+    ("Available today", "Style, filter and popups", "Icon markers, clustering, color by attribute, line and polygon styles, attribute filters and full feature popups on ArcGIS layers. The ArcGIS layer itself is unchanged."),
     ("Available today", "Point clouds, splats and 3D buildings", "LAS and LAZ point clouds, 3D Tiles and Gaussian splats beside your ArcGIS layers, and 3D buildings with each building's own popup."),
-    ("Coming soon", "3D globe and scene layers", "Your account layers on the 3D globe, and your organisation's scene layers, including point cloud scene layers."),
+    ("Coming soon", "3D globe and scene layers", "Your account layers on the 3D globe, and your organization's scene layers, including point cloud scene layers."),
     ("Coming soon", "Bitruvius ScorpioOne Spatial Engine", "One engine under everything BirunIQ moves, inside your deployment: Cloud Optimized GeoTIFF, the Turbo codecs, and I3S and 3D Tiles writers that are ahead of schedule and nearing readiness."),
 ]
 
@@ -835,7 +835,7 @@ def page_arcgis():
     cards = "".join(
         f'<div class="card rv{" d" + str(i % 4) if i % 4 else ""}"><span class="k">{E(k)}</span><h3 class="h3">{E(h)}</h3><p>{E(p)}</p></div>'
         for i, (k, h, p) in enumerate(ARCGIS_CARDS))
-    return head("BirunIQ for ArcGIS · BirunIQ", "BirunIQ for ArcGIS users: sign in with your own ArcGIS account and work with your content, your organisation's and Living Atlas inside BirunIQ. An interactive mock-up with an example organisation.") + header("arcgis.html") + f"""
+    return head("BirunIQ for ArcGIS · BirunIQ", "BirunIQ for ArcGIS users: sign in with your own ArcGIS account and work with your content, your organization's and Living Atlas inside BirunIQ. An interactive mock-up with an example organization.") + header("arcgis.html") + f"""
 <style>
 .ag-stage{{position:relative;width:100%;aspect-ratio:16/9;max-width:100%;border-radius:14px;overflow:hidden;border:1px solid rgba(242,239,230,.16);background:#04080F}}
 .ag-stage iframe{{position:absolute;inset:0;width:100%;height:100%;border:0}}
@@ -852,11 +852,11 @@ def page_arcgis():
 <section class="phero" style="padding-bottom:32px"><div class="wrap">
   <span class="eyebrow rv">Esri integration</span>
   <h1 class="display split">Your ArcGIS, inside BirunIQ.</h1>
-  <p class="lede rv d2">Sign in with your own ArcGIS Online or ArcGIS Enterprise account and work with the content Esri already lets you see: yours, your organisation's and ArcGIS Living Atlas, beside every BirunIQ module. Esri's permissions decide. BirunIQ never widens them.</p>
+  <p class="lede rv d2">Sign in with your own ArcGIS Online or ArcGIS Enterprise account and work with the content Esri already lets you see: yours, your organization's and ArcGIS Living Atlas, beside every BirunIQ module. Esri's permissions decide. BirunIQ never widens them.</p>
 </div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">
   <div class="ag-stage rv"><iframe src="arcgis/experience.html#full" title="BirunIQ for ArcGIS users, interactive mock-up" loading="lazy" allow="fullscreen"></iframe></div>
-  <div class="ag-actions"><a class="btn primary" href="arcgis/experience.html">Open full screen</a><span class="footnote" style="margin:0">An interactive mock-up of the BirunIQ Atlas screen with an example organisation: demo utility data on real public map data of Montpelier, Vermont. The Red Rocks splat and the 3D buildings are recordings from BirunIQ's own renderer.</span></div>
+  <div class="ag-actions"><a class="btn primary" href="arcgis/experience.html">Open full screen</a><span class="footnote" style="margin:0">An interactive mock-up of the BirunIQ Atlas screen with an example organization: demo utility data on real public map data of Montpelier, Vermont. The Red Rocks splat and the 3D buildings are recordings from BirunIQ's own renderer.</span></div>
 </div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">
   <div class="feat" style="align-items:start">
@@ -873,16 +873,16 @@ def page_arcgis():
 </div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">
   <div class="feat" style="align-items:start">
-    <div class="rv"><span class="eyebrow">Read and write</span><h2 class="h2" style="margin:16px 0">What your ArcGIS sign-in can do.</h2><p class="lede">Writing back to a customer's ArcGIS is switched on per organisation, and only after it has been proven with Esri.</p></div>
+    <div class="rv"><span class="eyebrow">Read and write</span><h2 class="h2" style="margin:16px 0">What your ArcGIS sign-in can do.</h2><p class="lede">Writing back to a customer's ArcGIS is switched on per organization, and only after it has been proven with Esri.</p></div>
     <div class="ag-table rv d1"><table><thead><tr><th scope="col">Capability</th><th scope="col">Status</th></tr></thead><tbody>{rows}</tbody></table></div>
   </div>
   <div class="grid g2" style="margin-top:56px">{cards}</div>
-  <p class="footnote" style="margin-top:32px">Controlled release means built and switched on per organisation. Coming soon means not available yet. ArcGIS, ArcGIS Online, ArcGIS Enterprise and ArcGIS Living Atlas are trademarks of Esri. No Esri partnership, certification or endorsement exists or is implied.</p>
+  <p class="footnote" style="margin-top:32px">Controlled release means built and switched on per organization. Coming soon means not available yet. ArcGIS, ArcGIS Online, ArcGIS Enterprise and ArcGIS Living Atlas are trademarks of Esri. No Esri partnership, certification or endorsement exists or is implied.</p>
 </div></section>
-{signup_section(title="Sign up for updates.", lede="Hear when ArcGIS editing and publishing open up, when 3D account and scene layers arrive, and when the ScorpioOne engine comes to BirunIQ.", perks=[("ArcGIS updates", "Controlled-release and coming-soon items as they move forward."), ("The trailer, by email", "Six minutes inside the running platform, across all seventeen editions."), ("A briefing, if you want one", "With your own organisation's ArcGIS content.")], button="Sign up for updates →", sid="updates")}
+{signup_section(title="Sign up for updates.", lede="Hear when ArcGIS editing and publishing open up, when 3D account and scene layers arrive, and when the ScorpioOne engine comes to BirunIQ.", perks=[("ArcGIS updates", "Controlled-release and coming-soon items as they move forward."), ("The trailer, by email", "Six minutes inside the running platform, across all seventeen editions."), ("A briefing, if you want one", "With your own organization's ArcGIS content.")], button="Sign up for updates →", sid="updates")}
 <section class="cta-band"><div class="ring" aria-hidden="true"></div><div class="wrap" style="display:grid;justify-items:center;gap:24px">
   <h2 class="h2 split" style="text-align:center">Bring your ArcGIS to the briefing.</h2>
-  <p class="lede rv" style="text-align:center">We'll show it working with your own organisation's content.</p>
+  <p class="lede rv" style="text-align:center">We'll show it working with your own organization's content.</p>
   <a class="btn primary rv" href="contact.html">Request a briefing</a>
 </div></section>
 """ + footer()

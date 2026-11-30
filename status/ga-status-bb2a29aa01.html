@@ -715,6 +715,8 @@ dash.draw('gantt', (el) => {
   s.append('g').attr('transform', `translate(0,${H - 20})`).call(d3.axisBottom(x).ticks(Math.max(2, Math.floor((W - lw) / 90))).tickFormat(d3.utcFormat('%b %-d'))).call((g) => g.selectAll('line,path').style('stroke', 'var(--cds-chart-axis)'));
   rows.forEach((r, i) => {
     const y = i * rh + 4;
+    if (i % 2) s.append('rect').attr('x', 0).attr('y', y - 3).attr('width', W).attr('height', rh).style('fill', 'var(--sd-track)').style('opacity', 0.35); // row stripe
+    s.append('line').attr('x1', 0).attr('x2', W).attr('y1', y + rh - 3).attr('y2', y + rh - 3).style('stroke', 'var(--sd-track)'); // row line
     const lab = r.name.length > 64 ? r.name.slice(0, 63) + '…' : r.name;
     s.append('text').attr('x', 0).attr('y', y + 13).text(lab);
     const a = x(p(r.start)); const b = Math.max(a + 6, x(d3.utcDay.offset(p(r.end || r.start), 1)));

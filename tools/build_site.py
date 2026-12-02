@@ -370,7 +370,7 @@ def page_home():
   <div class="sec-head"><span class="eyebrow rv">The thesis</span><h2 class="display split" style="font-size:clamp(2.4rem,6vw,5.4rem)">From observation to insight, and from insight to <span class="iq">action.</span></h2>
   <p class="lede rv d2">Satellites, sensors, registries and crews in the field already produce more observation than any agency can read. BirunIQ is the layer that turns all of it into decisions an agency can defend, in seventeen industries at once, on one sovereign engine.</p></div>
   <div class="grid g3">
-    <div class="card rv"><span class="k">01 · Observe</span><h3 class="h3">Every source, one fabric</h3><p>SAR, optical, thermal and 99 registered external sources, arriving continuously, plus what crews capture in the field.</p></div>
+    <div class="card rv"><span class="k">01 · Observe</span><h3 class="h3">Every source, one fabric</h3><p>SAR, optical, thermal and 102 registered external sources, arriving continuously, plus what crews capture in the field.</p></div>
     <div class="card rv d1"><span class="k">02 · Reason</span><h3 class="h3">One analyst</h3><p>An agent that reasons across every source the asking user is entitled to see, and nothing more.</p></div>
     <div class="card rv d2"><span class="k" style="color:var(--brass)">03 · Act</span><h3 class="h3">The deliverable you're held to</h3><p>Department modules that produce the record, the report and the decision the agency is actually accountable for.</p></div>
   </div>
@@ -380,7 +380,7 @@ def page_home():
   <div class="stats">
     <div class="stat rv"><b data-count="{N_INDUSTRIES}">{N_INDUSTRIES}</b><span>Industries</span><small>Each a licensed edition, on the same engine.</small></div>
     <div class="stat rv d1"><b data-count="{N_MODULES}">{N_MODULES}</b><span>Modules</span><small>{N_DEPT} department modules and 3 platform modules.</small></div>
-    <div class="stat rv d2"><b data-count="99">99</b><span>Registered sources</span><small>In seventeen categories, each connection-tested.</small></div>
+    <div class="stat rv d2"><b data-count="102">102</b><span>Registered sources</span><small>In seventeen categories, each connection-tested.</small></div>
     <div class="stat rv d3"><b data-count="{N_CAPS}">{N_CAPS}</b><span>Shared capabilities</span><small>Built once, inherited by every edition in the same release.</small></div>
   </div>
   <p class="footnote">Counts from the module registry and the source registry, November 2026.</p>
@@ -633,13 +633,13 @@ def page_platform():
             "Three-tier administration", "Floating, dockable panels", "Sun-position lighting and 3D measurement", "Drawing and annotation tools",
             "WGS84 · UTM · MGRS · State Plane", "UTM/MGRS grid overlay", "Street-level imagery", "Themeable interface",
             "Background monitoring daemon", "Multi-modal change detection", "LADM-aligned cadastral fabric", "Geography-aware data registry",
-            "External data-source integration (99)", "Commercial tasking with cost preview", "Point cloud and Gaussian splat rendering",
+            "External data-source integration (102)", "Commercial tasking with cost preview", "Point cloud and Gaussian splat rendering",
             "Print-ready map export", "Mapbook generation", "Module catalog system", "KPI dashboards", "Categorical and graduated symbology",
             "Sketch and markup with GeoJSON export", "Live compass rail navigation", "Feature cross-pollination across modules",
             "Per-user data-source overrides", "Project-level access control", "Analyst-tunable thresholds", "Real-time feature synchronisation",
             "Sovereignty-enforced deployment"]
     caps_html = "".join(f"<li>{E(c)}</li>" for c in caps)
-    return head("Platform · BirunIQ", "Inside the BirunIQ engine: one agent inside the user's grants, one substrate for many owners, 99 registered sources, BirunIQ Field, what leaves the building, the city in 3D, and a record with two clocks.") + header("platform.html") + f"""
+    return head("Platform · BirunIQ", "Inside the BirunIQ engine: one agent inside the user's grants, one substrate for many owners, 102 registered sources, BirunIQ Field, what leaves the building, the city in 3D, and a record with two clocks.") + header("platform.html") + f"""
 <section class="phero"><div class="wrap">
   <span class="eyebrow rv">The platform</span>
   <h1 class="display split">Underneath all of it is one engine.</h1>
@@ -692,7 +692,7 @@ def page_platform():
 </div></section>
 
 <section class="sec"><div class="wrap">
-  <div class="sec-head"><span class="eyebrow rv">Source data · the registry</span><h2 class="h2 split">99 registered sources. 17 categories. Each one connection-tested.</h2>
+  <div class="sec-head"><span class="eyebrow rv">Source data · the registry</span><h2 class="h2 split">102 registered sources. 17 categories. Each one connection-tested.</h2>
   <p class="lede rv d2">The registry is not a list of links. It is the integration program a customer never has to run, the license review they never have to repeat, and the silent feed failure they never have to discover in front of a minister.</p></div>
   <div class="grid g3">
     <div class="card rv"><span class="k">Boundaries & base</span><p>geoBoundaries · GADM · Overture · OpenStreetMap · OneGeology</p></div>
@@ -703,7 +703,7 @@ def page_platform():
     <div class="card rv d2"><span class="k">Tasking</span><p>Commercial SAR and optical tasking, costed before commitment. Nothing spends without a human.</p></div>
   </div>
   <div class="grid g4" style="margin-top:18px">
-    <div class="card rv"><div class="big">99</div><p>Sources registered, each an agreement, an endpoint, a schema and a refresh cadence.</p></div>
+    <div class="card rv"><div class="big">102</div><p>Sources registered, each an agreement, an endpoint, a schema and a refresh cadence.</p></div>
     <div class="card rv d1"><div class="big">0</div><p>License breaches by accident: the verdict resolves in code, per module and per scope.</p></div>
     <div class="card rv d2"><div class="big">Pass</div><p>A dead feed is visible: failures surface as a red result to an administrator, not an empty map.</p></div>
     <div class="card rv d3"><div class="big">Geo</div><p>Geography-aware: a national cadastre where one exists, the open continental fabric where it does not.</p></div>

@@ -838,7 +838,7 @@ def page_arcgis():
     cards = "".join(
         f'<div class="card rv{" d" + str(i % 4) if i % 4 else ""}"><span class="k">{E(k)}</span><h3 class="h3">{E(h)}</h3><p>{E(p)}</p></div>'
         for i, (k, h, p) in enumerate(ARCGIS_CARDS))
-    return head("BirunIQ for ArcGIS · BirunIQ", "BirunIQ for ArcGIS users: sign in with your own ArcGIS account and work with your content, your organization's and Living Atlas inside BirunIQ. An interactive mock-up with an example organization.") + header("arcgis.html") + f"""
+    return head("BirunIQ for ArcGIS · BirunIQ", "BirunIQ for ArcGIS users: your content, your organization's and Living Atlas inside BirunIQ, as yourself. Named-user sign-in is built, with the live test next. An interactive mock-up with an example organization.") + header("arcgis.html") + f"""
 <style>
 .ag-stage{{position:relative;width:100%;aspect-ratio:16/9;max-width:100%;border-radius:14px;overflow:hidden;border:1px solid rgba(242,239,230,.16);background:#04080F}}
 .ag-stage iframe{{position:absolute;inset:0;width:100%;height:100%;border:0}}
@@ -855,7 +855,7 @@ def page_arcgis():
 <section class="phero" style="padding-bottom:32px"><div class="wrap">
   <span class="eyebrow rv">Esri integration</span>
   <h1 class="display split">Your ArcGIS, inside BirunIQ.</h1>
-  <p class="lede rv d2">Sign in with your own ArcGIS Online or ArcGIS Enterprise account and work with the content Esri already lets you see: yours, your organization's and ArcGIS Living Atlas, beside every BirunIQ module. Esri's permissions decide. BirunIQ never widens them.</p>
+  <p class="lede rv d2">Work with the content Esri already lets you see, yours, your organization's and ArcGIS Living Atlas, beside every BirunIQ module. Esri's permissions decide, and BirunIQ never widens them. Signing in with your own ArcGIS Online or ArcGIS Enterprise account is built, and the live test with a real ArcGIS organization is next. Living Atlas, files and services work today.</p>
 </div></section>
 <section class="sec" style="padding-top:0"><div class="wrap">
   <div class="ag-stage rv"><iframe src="arcgis/experience.html#full" title="BirunIQ for ArcGIS users, interactive mock-up" loading="lazy" allow="fullscreen"></iframe></div>

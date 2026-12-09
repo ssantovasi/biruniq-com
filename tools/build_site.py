@@ -813,15 +813,18 @@ def page_sovereignty():
 
 
 ARCGIS_FILM = "VGVL_nK72ho"  # YouTube, unlisted; replace when a new cut is uploaded
+# Named-user read and sign-in are built and run against a stand-in portal; no real ArcGIS
+# organization has tested them yet (the Esri live-test account waits on a partner account).
+# Say "Available today" only after that live test passes (Steven, 2026-12-09).
 ARCGIS_STATUS = [
-    ("Read your content, your organization's and ArcGIS Living Atlas, as yourself, through BirunIQ's proxy. Nothing is copied.", "ok", "Available today"),
+    ("Read your content, your organization's and ArcGIS Living Atlas, as yourself, through BirunIQ's proxy. Nothing is copied.", "built", "Built, live test next"),
     ("Edit attributes on hosted feature layers", "cr", "Controlled release"),
     ("Add features, delete features, change geometry", "soon", "Coming soon"),
     ("Publish an uploaded BirunIQ dataset to your organization as a new hosted feature layer, license-checked, with its lineage", "cr", "Controlled release"),
     ("Publish analysis results as a new hosted service", "soon", "Coming soon"),
 ]
 ARCGIS_CARDS = [
-    ("Available today", "Sign in as yourself", "Each person connects their own ArcGIS Online or ArcGIS Enterprise account as a Named User. Esri's permissions decide what they see, and no Esri token ever reaches the browser."),
+    ("Built, live test next", "Sign in as yourself", "Each person connects their own ArcGIS Online or ArcGIS Enterprise account as a Named User. Esri's permissions decide what they see, and no Esri token ever reaches the browser."),
     ("Available today", "Living Atlas, files and services", "Living Atlas layers through GeoWizard; file geodatabases, shapefiles, KML and KMZ; Esri REST feature, map and image services, WMS, WMTS and WFS. Credits are kept."),
     ("Available today", "Style, filter and popups", "Icon markers, clustering, color by attribute, line and polygon styles, attribute filters and full feature popups on ArcGIS layers. The ArcGIS layer itself is unchanged."),
     ("Available today", "Point clouds, splats and 3D buildings", "LAS and LAZ point clouds, 3D Tiles and Gaussian splats beside your ArcGIS layers, and 3D buildings with each building's own popup."),
@@ -847,7 +850,7 @@ def page_arcgis():
 .ag-table tr:last-child td{{border-bottom:0}}
 .ag-table th{{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;opacity:.7}}
 .ag-pill{{display:inline-block;white-space:nowrap;font-size:.78rem;font-weight:600;padding:3px 10px;border-radius:999px;border:1px solid currentColor}}
-.ag-pill.ok{{color:#7ACB9A}} .ag-pill.cr{{color:#E8A56E}} .ag-pill.soon{{color:#E3B733}}
+.ag-pill.ok{{color:#7ACB9A}} .ag-pill.built{{color:#7DD3FC}} .ag-pill.cr{{color:#E8A56E}} .ag-pill.soon{{color:#E3B733}}
 </style>
 <section class="phero" style="padding-bottom:32px"><div class="wrap">
   <span class="eyebrow rv">Esri integration</span>

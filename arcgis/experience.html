@@ -252,7 +252,7 @@ header.top p{margin:0;max-width:78ch;color:var(--page-muted);line-height:1.55}
 .capm .cr b{font-size:13px;color:#e8f1f8;font-weight:600}
 .capm .cr small{grid-column:1;font-size:11px;color:#8aa2b8}
 .capm .cr .pill{grid-row:1/span 2;grid-column:2;justify-self:end;font-size:10px;font-weight:800;letter-spacing:.1em;padding:4px 9px;border-radius:999px;text-transform:uppercase;text-align:center}
-.pill.today{background:rgba(52,211,153,.16);border:1px solid rgba(52,211,153,.6);color:var(--ok)}
+.pill.today{background:rgba(52,211,153,.16);border:1px solid rgba(52,211,153,.6);color:var(--ok)} .pill.built{background:rgba(125,211,252,.12);border:1px solid rgba(125,211,252,.6);color:#7DD3FC}
 .pill.crl{background:rgba(251,191,36,.12);border:1px solid rgba(251,191,36,.6);color:var(--warn)}
 .pill.soon{background:var(--soon);color:#1a1200}
 .capm .cr.hi{border-color:rgba(var(--ac-rgb),.8);background:rgba(var(--ac-rgb),.08);box-shadow:0 0 0 1px rgba(var(--ac-rgb),.3)}
@@ -494,7 +494,7 @@ body.full .stage-box{border:0;border-radius:0}
 <header class="wrap top">
   <span class="eyebrow">BirunIQ · for ArcGIS users</span>
   <h1>Your ArcGIS, working inside BirunIQ</h1>
-  <p>What an ArcGIS Named User sees in BirunIQ Atlas, on real streets, imagery and FEMA flood zones in Montpelier, Vermont: connect their own account, add Living Atlas layers, style and filter points, lines and polygons, bring in files and any ArcGIS or OGC service, view point clouds and Gaussian splats, and see exactly what their sign-in can read, edit and publish today. "Controlled release" is built and switched off; "coming soon" is not available yet.</p>
+  <p>What an ArcGIS Named User sees in BirunIQ Atlas, on real streets, imagery and FEMA flood zones in Montpelier, Vermont: connect their own account, add Living Atlas layers, style and filter points, lines and polygons, bring in files and any ArcGIS or OGC service, view point clouds and Gaussian splats, and see exactly what their sign-in can read, edit and publish. Sign-in and reading are built, with the live test against a real ArcGIS organization next; "controlled release" is built and switched off; "coming soon" is not available yet.</p>
 </header>
 
 <div class="wrap">
@@ -631,7 +631,7 @@ body.full .stage-box{border:0;border-radius:0}
       <div class="capm" id="capm">
         <h4>What your ArcGIS sign-in can do in BirunIQ</h4>
         <p>Named User sign-in. Everything goes through BirunIQ's server; ArcGIS permissions decide what you can see and change.</p>
-        <div class="cr" id="cm1"><b>Read: your content, your organization's, and Living Atlas</b><small>Through BirunIQ's proxy; nothing copied; Esri permissions decide.</small><span class="pill today">Available today</span></div>
+        <div class="cr" id="cm1"><b>Read: your content, your organization's, and Living Atlas</b><small>Built; the live test with a real ArcGIS organization is next. Through BirunIQ's proxy; nothing copied; Esri permissions decide.</small><span class="pill built">Built</span></div>
         <div class="cr" id="cm2"><b>Edit attributes on hosted feature layers</b><small>Built. A per-organization switch, off by default.</small><span class="pill crl">Controlled release</span></div>
         <div class="cr" id="cm3"><b>Add features · delete features · change geometry</b><small>Built. No deployment can switch it on until the live test with Esri.</small><span class="pill soon">Coming soon</span></div>
         <div class="cr" id="cm4"><b>Publish a new hosted feature layer from an uploaded dataset</b><small>Tech admin; license-checked; lineage and the generated mark go in the description.</small><span class="pill crl">Controlled release</span></div>
@@ -670,7 +670,7 @@ body.full .stage-box{border:0;border-radius:0}
   <nav class="chapters" id="chapters" aria-label="Chapters"></nav>
 
   <section class="notes" aria-label="Notes for the presenter">
-    <div><b>Read, edit and publish, exactly</b>Read (your content, your organization's, Living Atlas): available today. Edit attributes on hosted feature layers: built, controlled release (per-organization switch, off by default). Add, delete and geometry edits: built, coming soon (no deployment can switch them on until the live test with Esri). Publish a new hosted feature layer from an uploaded dataset: built, controlled release. Publish analysis results as a new service: coming soon, not built.</div>
+    <div><b>Read, edit and publish, exactly</b>Read (your content, your organization's, Living Atlas): built, with the live test against a real ArcGIS organization next. Edit attributes on hosted feature layers: built, controlled release (per-organization switch, off by default). Add, delete and geometry edits: built, coming soon (no deployment can switch them on until the live test with Esri). Publish a new hosted feature layer from an uploaded dataset: built, controlled release. Publish analysis results as a new service: coming soon, not built.</div>
     <div><b>Available today beside ArcGIS</b>Living Atlas search; Shapefile and File Geodatabase upload; ArcGIS feature, map and image services and OGC WMS, WMTS and WFS by URL; styling and filtering points, lines and polygons; LAS and LAZ point clouds, 3D Tiles and Gaussian splats in the 3D Data panel; 3D buildings in the 3D views. The 3D buildings and the Red Rocks splat are recordings of BirunIQ's own renderer. The <span class="engine-name"></span> is coming soon and is not part of BirunIQ yet.</div>
     <div><b>How it stays safe</b>Sign-in is OAuth 2.0 with PKCE on the organization's own ArcGIS page. The BirunIQ server holds the tokens, sends each only to the ArcGIS host that issued it, and never puts one in the browser. ArcGIS permissions decide what each person sees.</div>
     <div><b>About the data</b>Streets, buildings, rivers and place names: © OpenStreetMap contributors (ODbL). Flood zones: FEMA National Flood Hazard Layer (public domain), shown as Esri's Living Atlas layer. Imagery: USGS NAIP Plus (USDA NAIP, public domain). Hydrants, water mains, valves, work orders, the point cloud and the "Example County (demo)" ArcGIS organization are synthetic demo data placed on the real streets; they are not the City of Montpelier's. No partnership with Esri is claimed.</div>
@@ -1239,7 +1239,7 @@ body.full .stage-box{border:0;border-radius:0}
       $('pane').innerHTML=P.connect();$('pane').insertAdjacentHTML('afterbegin','<p class="msg">Disconnected. Your ArcGIS sign-in was revoked. Layers you added from ArcGIS stay in the Catalog and load again when you reconnect.</p>');
       hydShow(false);ringsShow(null);mainsShow(false);attr('hyd',0);attr('mains',0);counts();extCount(1);
       await wait(3000);
-      cap('BirunIQ for ArcGIS users','Read today; edit and publish in controlled release; analysis publishing, adds, deletes and geometry coming soon.');
+      cap('BirunIQ for ArcGIS users','Read: built, live test next. Edit and publish in controlled release; analysis publishing, adds, deletes and geometry coming soon.');
       docks('');capm(true,null);await wait(5200);
       cap('BirunIQ for ArcGIS users','Your account and your organization\'s data, with ArcGIS permissions intact. Point clouds and splats beside them today; 3D layers and the Bitruvius engine coming soon.');await wait(4200);
       capm(false);

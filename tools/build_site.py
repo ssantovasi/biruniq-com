@@ -130,6 +130,22 @@ ED = [
          film=[(209.6, "GreenScope. Findings with inspection photos, and risk by zone."),
                (214.9, "Groundwater. Over thirteen hundred monitoring wells, clustered by count. Zoom in, and they open into well records.")]),
 ]
+# Added 2026-12-12 (content pass): one sentence each, from work merged to cartos-Project main
+# since 2026-11-30. Each says what is built; none claims a customer, a figure or a prod rollout.
+EXTRA = {
+    "atlas": "Captures made in BirunIQ Field become Atlas records.",
+    "terra": "Adjudicating a parcel sits behind its own role, which requires a second factor, and the record can be exported.",
+    "flux": "A tenant can load its own estate, sites, assets and readings, from a file.",
+    "petrocore": "A tenant can load its own pre-incident plans and environmental program records.",
+    "greenscope": "A reviewer approves or rejects a draft environmental record before it counts.",
+    "harvest": "A tenant can load its own farmers, parcels and crop calendar from a file.",
+    "milepost": "Road incidents can be entered or loaded from a file, and the executive and portfolio views draw every project the signed-in user may see.",
+    "tower": "Airfield rescue and firefighting incidents can be entered or loaded from a file.",
+    "blueprint": "The portfolio view draws every project the signed-in user may see.",
+}
+for e in ED:
+    if e["slug"] in EXTRA:
+        e["body"] = e["body"] + [EXTRA[e["slug"]]]
 ED_BY = {e["slug"]: e for e in ED}
 for e in ED:
     e["modules"] = [m["label"] for m in CAT[e["cat"]]["modules"]]
@@ -383,7 +399,7 @@ def page_home():
     <div class="stat rv d2"><b data-count="102">102</b><span>Registered sources</span><small>In seventeen categories, each connection-tested.</small></div>
     <div class="stat rv d3"><b data-count="{N_CAPS}">{N_CAPS}</b><span>Shared capabilities</span><small>Built once, inherited by every edition in the same release.</small></div>
   </div>
-  <p class="footnote">Counts from the module registry and the source registry, November 2026.</p>
+  <p class="footnote">Counts from the module registry and the source registry, December 2026.</p>
 </div></section>
 
 <section class="sec glow-top" id="trailer"><div class="wrap">
@@ -671,7 +687,7 @@ def page_platform():
   <div class="feat rev" style="margin-top:30px">
     <div class="fx"><div class="frame rv">{vid("admin", label="Admin console")}</div></div>
     <div class="rv"><span class="eyebrow">Three admin tiers, in-app</span><h3 class="h2" style="margin:16px 0">No separate console.</h3>
-      <ul class="mods" style="grid-template-columns:1fr"><li><span>01</span>Provider admin: which modules are enabled across the deployment</li><li><span>02</span>Tech admin: module defaults and the shared feature pool</li><li><span>03</span>User admin: users, roles and teams, inside the tenant's own boundary and no other</li><li><span>04</span>Data sources, each external feed with its status, and one switch for external data</li><li><span>05</span>A new tenant's first administrator set up from the command line, with a one-time link and no password</li></ul></div>
+      <ul class="mods" style="grid-template-columns:1fr"><li><span>01</span>Provider admin: which modules are enabled across the deployment</li><li><span>02</span>Tech admin: module defaults and the shared feature pool</li><li><span>03</span>User admin: users, roles and teams, inside the tenant's own boundary and no other. Disabling a user signs them out</li><li><span>04</span>Data sources, each external feed with its status, and one switch for external data</li><li><span>05</span>A new tenant's first administrator set up from the command line, with a one-time link and no password</li></ul></div>
   </div>
 </div></section>
 
@@ -729,8 +745,8 @@ def page_platform():
   <div class="sec-head"><span class="eyebrow rv">Export · layout · services</span><h2 class="h2 split">What leaves the building.</h2>
   <p class="lede rv d2">An operating picture that cannot produce the artifact an agency files is a demonstration, not a system.</p></div>
   <div class="grid g3">
-    <div class="card rv"><span class="k">Export & layout</span><ul><li>Professional layout composer</li><li>Multi-page mapbook from the live scene</li><li>Print-ready map export</li><li>Incident and event reports in HTML and DOCX, from one report model on one stylesheet</li><li>GeoJSON export of sketches and markup</li></ul></div>
-    <div class="card rv d1"><span class="k">Local data & GIS services</span><ul><li>ArcGIS Feature and Map Server, query and upsert</li><li>Your own ArcGIS Online or ArcGIS Enterprise account, each person signed in as themselves (built; live test next)</li><li>ArcGIS layers linked into a module map, read with each viewer's own permissions (built; live test next)</li><li>Attribute editing and publishing to ArcGIS (in controlled release)</li><li>COG · XYZ raster · GeoJSON URL · PostGIS</li><li>NASA GIBS and STAC as persistable overlays</li><li>Local GeoTIFF and CSV upload</li><li>LAS/LAZ point clouds committed as team-scoped layers, with lineage</li></ul></div>
+    <div class="card rv"><span class="k">Export & layout</span><ul><li>Professional layout composer</li><li>Multi-page mapbook from the live scene</li><li>Print-ready map export</li><li>Incident and event reports in HTML and DOCX, from one report model on one stylesheet</li><li>GeoJSON export of sketches and markup</li><li>A board export from each edition's own board</li></ul></div>
+    <div class="card rv d1"><span class="k">Local data & GIS services</span><ul><li>ArcGIS Feature and Map Server, query and upsert</li><li>Your own ArcGIS Online or ArcGIS Enterprise account, each person signed in as themselves (built; live test next)</li><li>ArcGIS layers linked into a module map, read with each viewer's own permissions (built; live test next)</li><li>Attribute editing and publishing to ArcGIS (in controlled release)</li><li>COG · XYZ raster · GeoJSON URL · PostGIS</li><li>NASA GIBS and STAC as persistable overlays</li><li>Local GeoTIFF and CSV upload</li><li>Your own records from a file, with lineage: farmers and parcels, a renewable estate, road and airfield incidents, pre-incident plans</li><li>LAS/LAZ point clouds committed as team-scoped layers, with lineage</li></ul></div>
     <div class="card rv d2"><span class="k">The surfaces</span><ul><li>Floating, snapshot-able panels</li><li>KPI dashboards and the module catalog</li><li>Point clouds and Gaussian splats</li><li>UTM/MGRS grid and coordinate readout</li></ul></div>
   </div>
 </div></section>
@@ -797,10 +813,12 @@ def page_sovereignty():
     <div class="grid g2">
       <div class="card rv"><span class="k">Database</span><h3 class="h3">Row-level security</h3><p>Each tenant's data is separated in the database itself. The server refuses to start as a role that could bypass it.</p></div>
       <div class="card rv d1"><span class="k">Access</span><h3 class="h3">Scoped by team</h3><p>Inside a tenant, access follows the team, not the whole organization.</p></div>
-      <div class="card rv d2"><span class="k">Identity</span><h3 class="h3">One sign-in, two factors</h3><p>One identity across every edition and the field app, with a second factor at sign-in.</p></div>
+      <div class="card rv d2"><span class="k">Identity</span><h3 class="h3">One sign-in, two factors</h3><p>One identity across every edition and the field app. A second factor is required of every user on a customer tenant, including sign-ins brokered from another identity provider.</p></div>
       <div class="card rv d3"><span class="k">Licenses</span><h3 class="h3">Clean supply chain</h3><p>Every model, dataset and dependency carries a license class, and each model a provenance manifest.</p></div>
       <div class="card rv d3"><span class="k">Keys</span><h3 class="h3">Rotatable encryption</h3><p>Stored credentials and connector tokens are encrypted at rest, and the key can be rotated without losing them: the old key only decrypts while every row moves to the new one.</p></div>
       <div class="card rv"><span class="k">Personal data</span><h3 class="h3">Marked, and cleared on sign-out</h3><p>Every column that holds personal data carries a mark the database can be asked for. Signing out clears what the browser held of the person's name and work.</p></div>
+      <div class="card rv d1"><span class="k">Offboarding</span><h3 class="h3">Disable a user, and they are out</h3><p>Disabling a user in the admin console signs them out too. The field app's offline sign-in is capped at ten hours and revoked at sign-out.</p></div>
+      <div class="card rv d2"><span class="k">Sidecars</span><h3 class="h3">Kept off the host network</h3><p>The model and data sidecars run on their own network, with no route to the host or to the cloud metadata address.</p></div>
     </div>
   </div>
 </div></section>

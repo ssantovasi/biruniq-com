@@ -54,10 +54,12 @@
     <div class="grid g2">
       <div class="card rv"><span class="k">Database</span><h3 class="h3">Row-level security</h3><p>Each tenant's data is separated in the database itself. The server refuses to start as a role that could bypass it.</p></div>
       <div class="card rv d1"><span class="k">Access</span><h3 class="h3">Scoped by team</h3><p>Inside a tenant, access follows the team, not the whole organization.</p></div>
-      <div class="card rv d2"><span class="k">Identity</span><h3 class="h3">One sign-in, two factors</h3><p>One identity across every edition and the field app, with a second factor at sign-in.</p></div>
+      <div class="card rv d2"><span class="k">Identity</span><h3 class="h3">One sign-in, two factors</h3><p>One identity across every edition and the field app. A second factor is required of every user on a customer tenant, including sign-ins brokered from another identity provider.</p></div>
       <div class="card rv d3"><span class="k">Licenses</span><h3 class="h3">Clean supply chain</h3><p>Every model, dataset and dependency carries a license class, and each model a provenance manifest.</p></div>
       <div class="card rv d3"><span class="k">Keys</span><h3 class="h3">Rotatable encryption</h3><p>Stored credentials and connector tokens are encrypted at rest, and the key can be rotated without losing them: the old key only decrypts while every row moves to the new one.</p></div>
       <div class="card rv"><span class="k">Personal data</span><h3 class="h3">Marked, and cleared on sign-out</h3><p>Every column that holds personal data carries a mark the database can be asked for. Signing out clears what the browser held of the person's name and work.</p></div>
+      <div class="card rv d1"><span class="k">Offboarding</span><h3 class="h3">Disable a user, and they are out</h3><p>Disabling a user in the admin console signs them out too. The field app's offline sign-in is capped at ten hours and revoked at sign-out.</p></div>
+      <div class="card rv d2"><span class="k">Sidecars</span><h3 class="h3">Kept off the host network</h3><p>The model and data sidecars run on their own network, with no route to the host or to the cloud metadata address.</p></div>
     </div>
   </div>
 </div></section>
